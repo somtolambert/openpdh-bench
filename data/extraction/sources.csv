@@ -1,5 +1,5 @@
 source_id,doi,first_author,year,journal,open_access,curated_by,extraction_date,verified_by,verified_date,notes
-S0001,10.1021/acsanm.0c01392,Martínez-Prieto,2020,ACS Applied Nano Materials,TRUE,SL,2026-10-19,,,"Magnetically induced (induction) heating; Europe PMC PMC7386363. Bed contains magnetic heating agents (FeCo@C, Co@C) carrying PtSn."
+S0001,10.1021/acsanm.0c01392,Martínez-Prieto,2020,ACS Applied Nano Materials,TRUE,SL,2026-10-19,SL,2026-11-28,"Magnetically induced (induction) heating; Europe PMC PMC7386363. Bed contains magnetic heating agents (FeCo@C, Co@C) carrying PtSn."
 S0002,10.1039/d6sc02757a,Iwanojko,2026,Chemical Science,TRUE,SL,2026-10-19,,,Europe PMC PMC13456048. SOMC-prepared PtxSn/SiO2 series.
 S0003,10.1021/acs.iecr.3c04089,Festa,2024,Industrial & Engineering Chemistry Research,TRUE,SL,2026-10-19,,,"Europe PMC PMC11440506. 13.5 g pellet-scale tests, steam co-feed (C3H8/H2O = 8/2). Paper WHSV is on total feed mass; propane-basis WHSV computed here."
 S0004,10.3390/ijms232112724,Zhang,2022,International Journal of Molecular Sciences,TRUE,SL,2026-10-19,,,"Europe PMC PMC9695521. Authors list their own equilibrium conversion (40.8% at 590 C, pure propane) in Table 2."

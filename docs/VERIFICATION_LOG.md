@@ -6,7 +6,7 @@
 
 | Paper | Rows | Catalysts | Verified | Date | Corrections |
 |---|---|---|---|---|---|
-| S0001 (Martínez-Prieto 2020) | 2 | 1 | no | | |
+| S0001 (Martínez-Prieto 2020) | 2 | 1 | yes | 2026-11-28 | none |
 | S0002 (Iwanojko 2026) | 11 | 4 | no | | |
 | S0003 (Festa 2024) | 8 | 4 | no | | |
 | S0004 (Zhang 2022) | 5 | 5 | no | | |
@@ -36,3 +36,9 @@ Each entry: date, row ID, what was checked, result, and any correction (old valu
 - Selectivity basis: molar basis confirmed. Unchanged.
 - Temperature measurement: RF rows read by pyrometer at a spot on top of the catalyst-coated monolith through the reactor wall; conventional rows by a thermocouple at the center of the monolith. Labels unchanged; description added to the row notes.
 - Reactor pressure: atmospheric (confirmed earlier, 19 Oct 2026).
+
+### 2026-11-28: S0001 (Martínez-Prieto et al., ACS Applied Nano Materials, 2020), verified by SL
+
+- Rows S0001-C01-M01 and M02 (Table 1, PDH rows at 44 and 65 mT): every value checked against the paper. Both match. No corrections.
+- Catalyst S0001-C01: matches. No correction.
+- Temperature basis: kept as bed thermocouple (the measured value, which the authors note may be below the catalyst-surface temperature); conversions kept from Table 1 rather than the rounded text.
