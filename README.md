@@ -1,6 +1,6 @@
 # OpenPDH-Bench
 
-**Status:** v1.0.0, released 19 October 2026 | **Maintainer:** Somtochukwu Lambert, Independent Researcher, College Station, Texas ([ORCID 0009-0008-1386-6141](https://orcid.org/0009-0008-1386-6141)) | **License:** data and docs CC BY 4.0, code MIT
+**Status:** v1.0.0 published on GitHub 19 October 2026; row-by-row verification in progress for v1.0.1 (see [docs/VERIFICATION_LOG.md](docs/VERIFICATION_LOG.md)) | **Maintainer:** Somtochukwu Lambert, Independent Researcher, College Station, Texas ([ORCID 0009-0008-1386-6141](https://orcid.org/0009-0008-1386-6141)) | **License:** data and docs CC BY 4.0, code MIT
 
 **In plain terms:** Propylene is a building block for plastics and chemicals, and turning propane into propylene ("propane dehydrogenation") is a large industry. Hundreds of papers report new catalysts for it, but every lab tests at different temperatures, pressures and dilutions, so their results can't be compared directly. OpenPDH-Bench collects published results into one open table and places each result against the highest conversion thermodynamics allows at that result's own conditions. It also records how the reactor was heated, including electrified methods such as induction and radio-frequency heating.
 
@@ -13,7 +13,7 @@ OpenPDH-Bench is a harmonized, versioned dataset of non-oxidative propane dehydr
 <!-- headline:start -->
 Equilibrium calculator: 18 of 18 checks pass (`data/processed/qa_equilibrium.txt`). Reaction enthalpy at 25 °C: 124.4 kJ/mol. For pure propane at 1 bar the ceiling is 31.0% at 550 °C, 48.9% at 600 °C and 67.4% at 650 °C; diluting to 10% propane raises the 600 °C ceiling to 80.8%.
 
-Catalyst data: 153 test points for 51 catalysts from 17 papers (17 of 17 checked against the paper by the curator). 3 points sit above the equilibrium ceiling and are flagged.
+Catalyst data: 153 test points for 51 catalysts from 17 papers (0 of 17 verified row by row by the maintainer). 3 points sit above the equilibrium ceiling and are flagged.
 <!-- headline:end -->
 
 ![Each reported initial conversion against its own equilibrium ceiling](paper/figures/fig2_approach_to_equilibrium.png)
@@ -78,7 +78,7 @@ eq_conversion(600, P_bar=1.0, y_C3H8=0.5, y_H2=0.5)  # 1:1 H2 co-feed -> ~0.35
 
 ## How the data were made
 
-Papers were found through Europe PMC and screened under the written protocol in [docs/EXTRACTION_PROTOCOL.md](docs/EXTRACTION_PROTOCOL.md); every paper looked at is listed in `data/extraction/screening_log.csv` with the reason it was included, deferred or excluded. Values were entered with software assistance and checked against each paper by the curator. Every build re-runs automatic checks: each number is traced to its paper's text, each citation is matched to Crossref, and each result is tested against the physics (nothing should beat the equilibrium ceiling by more than 2 points without a flag). The maintainer is a co-author of one included paper (S0017).
+Papers were found through Europe PMC and screened under the written protocol in [docs/EXTRACTION_PROTOCOL.md](docs/EXTRACTION_PROTOCOL.md); every paper looked at is listed in `data/extraction/screening_log.csv` with the reason it was included, deferred or excluded. Values were entered with software assistance. Each paper is then verified row by row against the source by the maintainer; the `verified_by` and `verified_date` columns of `data/extraction/sources.csv` show which papers have been verified, and [docs/VERIFICATION_LOG.md](docs/VERIFICATION_LOG.md) records every check and correction. Every build re-runs automatic checks: each number is traced to its paper's text, each citation is matched to Crossref, and each result is tested against the physics (nothing should beat the equilibrium ceiling by more than 2 points without a flag). The maintainer is a co-author of one included paper (S0017).
 
 ## Limitations
 

@@ -19,7 +19,7 @@ text = (f"Equilibrium calculator: {e['qa_checks_passed']} of {e['qa_checks_total
         f"diluting to 10% propane raises the 600 °C ceiling to {e['X_eq_10pct_1bar']['600']}%.\n\n")
 if d.get("n_measurements"):
     text += (f"Catalyst data: {d['n_measurements']} test points for {d['n_catalysts']} catalysts from "
-             f"{d['n_sources']} papers ({d['n_sources_verified']} of {d['n_sources']} checked against the paper by the curator). "
+             f"{d['n_sources']} papers ({d['n_sources_verified']} of {d['n_sources']} verified row by row by the maintainer). "
              f"{d['n_above_eq_flags']} points sit above the equilibrium ceiling and are flagged.")
 else:
     text += "Catalyst data: none extracted yet."

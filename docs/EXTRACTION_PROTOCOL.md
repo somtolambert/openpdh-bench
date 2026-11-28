@@ -61,7 +61,7 @@ These decide whether two reported numbers mean the same thing. The extractor rec
 3. Add each test point to `measurements.csv` as `S0001-C01-M01`, ...
 4. Put anything odd in `extractor_flags` (for example `temperature_ambiguous;feed_inferred_from_SI`).
 5. Run `python code/03_build_and_qa.py`. Fix every ERROR. Read every WARN and FLAG against the paper.
-6. A second person (or the maintainer on a later day) re-checks at least one row per paper against the PDF and fills `verified_by` and `verified_date`.
+6. The maintainer verifies every row of the paper against the PDF (section 10) and only then fills `verified_by` and `verified_date`.
 
 ## 7. What we never copy
 
@@ -69,7 +69,7 @@ Numbers and facts are recorded with credit to the paper. Text, figures, and tabl
 
 ## 8. Additions after the first batch (October 2026)
 
-0. **Tools.** Extraction is done with software assistance (search, full-text download, AI-assisted reading of tables and text). Every entry is checked by the curator against the paper before release, and the automatic checks below run on every build.
+0. **Tools.** Extraction is done with software assistance (search, full-text download, AI-assisted reading of tables and text). Every entry is verified by the maintainer against the paper (section 10), and the automatic checks below run on every build.
 1. **Finding papers.** `python code/00_literature.py search` queries Europe PMC for open-access full texts and logs the query in `search_log.csv`. `fetch PMC...` downloads full text for reading into `data/raw/literature/` (never published; only fingerprints go into `PROVENANCE.txt`). Every paper looked at is recorded in `screening_log.csv` as `included`, `deferred` (numbers only in figures or SI) or `excluded` (out of scope), with the reason.
 2. **Comparison tables in papers.** Many papers include a table comparing their catalyst with earlier work. Only rows marked "this work" are entered. Rows citing other papers are never entered under the citing paper; the cited paper is added as its own source instead.
 3. **Citations.** `first_author`, `year` and `journal` are filled from Crossref by `python tools/check_dois.py --fill`, never typed from memory. The same script reports any mismatch.
@@ -93,3 +93,7 @@ Numbers and facts are recorded with credit to the paper. Text, figures, and tabl
 | Inconsistent units in a paper (S0005 kd) | Kept as printed, with a QA warning. |
 | Space-velocity conversions | Converted to g propane per g catalyst per hour, marked `computed`. |
 | Maintainer's own paper (S0017) | Included, with disclosure. Reactor pressure confirmed atmospheric. |
+
+## 10. Verification
+
+A paper counts as verified only when the maintainer has checked every one of its rows against the paper: each measurement (conditions, conversion, selectivity, time on stream, deactivation constant) and each catalyst (loadings, support, synthesis, pretreatment). Judgment calls made during extraction are ruled on and added to the decision record. Each check and correction is recorded in `docs/VERIFICATION_LOG.md`, and `verified_by` and `verified_date` in `sources.csv` are filled on the day the paper is finished.
