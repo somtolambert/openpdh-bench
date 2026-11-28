@@ -22,10 +22,17 @@
 | S0014 (Rochlitz 2023) | 14 | 3 | no | | |
 | S0015 (Raman 2021) | 9 | 3 | no | | |
 | S0016 (Zhao 2026) | 3 | 3 | no | | |
-| S0017 (Rout 2024) | 16 | 1 | no | | |
+| S0017 (Rout 2024) | 16 | 1 | yes | 2026-11-28 | none to values; 2 notes clarified |
 
 ## Checks and corrections
 
 Each entry: date, row ID, what was checked, result, and any correction (old value to new value, with the paper location).
 
-*No entries yet.*
+### 2026-11-28: S0017 (Rout et al., Reaction Chemistry & Engineering, 2024), verified by SL
+
+- Rows S0017-C01-M01 to M16 (Table 1, RF and conventional heating, cycles 1 to 4, initial and final): every value checked against the paper (temperature, pressure, feed, flow, catalyst mass, time on stream, conversion, selectivity). All 16 match. No corrections.
+- Catalyst S0017-C01 (loading, support, synthesis, pretreatment): matches. No correction.
+- Catalyst mass: confirmed to be the whole washcoat mass. Value unchanged; note added to all 16 rows.
+- Selectivity basis: molar basis confirmed. Unchanged.
+- Temperature measurement: RF rows read by pyrometer at a spot on top of the catalyst-coated monolith through the reactor wall; conventional rows by a thermocouple at the center of the monolith. Labels unchanged; description added to the row notes.
+- Reactor pressure: atmospheric (confirmed earlier, 19 Oct 2026).

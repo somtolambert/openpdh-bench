@@ -3,6 +3,7 @@
 ## Unreleased (v1.0.1, in progress)
 
 - Verification marks reset. In v1.0.0 every paper was marked as verified (`verified_by`) when the release was approved, before a row-by-row check of each paper against its source had been done. The marks are now cleared and are being re-entered paper by paper as each one is verified row by row; progress and every correction are recorded in `docs/VERIFICATION_LOG.md`.
+- S0017 verified row by row (16 rows, 1 catalyst): no value corrections; row notes now state that the catalyst mass is the whole washcoat and describe where each temperature was measured.
 
 ## v1.0.0 (2026-10-19)
 
