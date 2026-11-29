@@ -6,10 +6,10 @@
 
 | Paper | Rows | Catalysts | Verified | Date | Corrections |
 |---|---|---|---|---|---|
-| S0001 (Martínez-Prieto 2020) | 2 | 1 | yes | 2026-11-28 | none |
+| S0001 (Martínez-Prieto 2020) | 2 | 1 | yes | 2026-11-28 | none; 2 quoted equilibria still to check |
 | S0002 (Iwanojko 2026) | 11 | 4 | yes | 2026-11-28 | heating mode confirmed (flag removed) |
 | S0003 (Festa 2024) | 8 | 4 | yes | 2026-11-28 | none to values; WHSV basis noted |
-| S0004 (Zhang 2022) | 5 | 5 | no | | |
+| S0004 (Zhang 2022) | 5 | 5 | yes | 2026-11-29 | none; 7 quoted equilibria still to check |
 | S0005 (Niu 2024) | 8 | 4 | no | | |
 | S0006 (Ye 2024) | 14 | 6 | no | | |
 | S0007 (Wang 2022) | 29 | 1 | no | | |
@@ -55,3 +55,12 @@ Each entry: date, row ID, what was checked, result, and any correction (old valu
 - Rows S0003-C01-M01 to S0003-C03-M03 (text and Tables 1 and 3): every value checked against the paper. All 8 match.
 - Catalysts S0003-C01 to C04: all match.
 - Space velocity: the paper states WHSV = 4 h-1 on the total feed (propane + steam). Kept on the benchmark's propane basis (3.63 h-1) so it compares with other studies; the paper's stated value and basis are now in each row's notes.
+
+### 2026-11-29: S0004 (Zhang et al., International Journal of Molecular Sciences, 2022), verified by SL
+
+- Rows S0004-C01-M01 to S0004-C05-M01 (Section 2.2 text and Table 2): every value checked against the paper. All 5 match, including the 34.9% initial conversion of Pt1Sn2/DMSN in Table 2. No corrections.
+- Catalysts S0004-C01 to C05: all match.
+
+### 2026-11-29: Gap found in the verification workbook
+
+The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements and catalysts but not the equilibrium conversions that papers print (`quoted_equilibria.csv`, 11 rows from S0001, S0004, S0008 and S0012). A tab for them has been added. The 2 rows from S0001 and 7 from S0004 are still to be checked; until they are, those two papers are verified for their measurements and catalysts only. S0017, S0002 and S0003 print no equilibrium values, so they are unaffected.
