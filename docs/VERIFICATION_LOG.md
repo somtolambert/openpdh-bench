@@ -11,7 +11,7 @@
 | S0003 (Festa 2024) | 8 | 4 | yes | 2026-11-28 | none to values; WHSV basis noted |
 | S0004 (Zhang 2022) | 5 | 5 | yes | 2026-11-29 | none; 7 quoted equilibria checked 2026-11-29 |
 | S0005 (Niu 2024) | 8 | 4 | yes | 2026-11-29 | none |
-| S0006 (Ye 2024) | 14 | 6 | no | | |
+| S0006 (Ye 2024) | 14 | 6 | yes | 2026-11-29 | pressure now stated, not assumed |
 | S0007 (Wang 2022) | 29 | 1 | no | | |
 | S0008 (Nakaya 2020) | 4 | 2 | no | | |
 | S0009 (Searles 2017) | 2 | 1 | no | | |
@@ -76,3 +76,12 @@ The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements a
 - Feed: the Methods feed (16% C3H8, 20% H2, balance N2) is kept over the Fig. 5 caption (C3H8:N2 = 1:5); the conflict stays flagged.
 - Deactivation constants: kept as printed, with the QA warning that they are about 60 to 80 times smaller than the paper's own formula gives from its Table 2 conversions.
 - Run length: final time on stream kept at about 4 h, as the text states.
+
+### 2026-11-29: S0006 (Ye et al., Precision Chemistry, 2024), verified by SL
+
+- Rows S0006-C01-M01 to S0006-C04-M03 (text describing Figs. 4a, 5a and 5d): every value checked against the paper. All 14 match. No value corrections.
+- Catalysts S0006-C01 to C06: all match.
+- Pressure: Section 2.3 states atmospheric pressure, so `pressure_assumed` is now FALSE for all 14 rows (value unchanged, 1.01325 bar). Section 2.3 also gives 0.05 g catalyst diluted with 1 g quartz in a 10 mm quartz reactor; added to the row notes.
+- The three 550 C initial conversions above the equilibrium ceiling (S0006-C01-M01, C03-M01, C04-M01) are kept as printed, with their flag.
+- S0006-C04-M03 (600 C): the caption flow (30 mL/min) and stated WHSV (17.7 h-1) are kept; the conflict with the Methods flow stays flagged.
+- Approximate and lower-bound values are kept with their flags; the same rule applies to the other papers that give approximate values.
