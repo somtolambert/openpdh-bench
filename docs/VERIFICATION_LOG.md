@@ -6,11 +6,11 @@
 
 | Paper | Rows | Catalysts | Verified | Date | Corrections |
 |---|---|---|---|---|---|
-| S0001 (Martínez-Prieto 2020) | 2 | 1 | yes | 2026-11-28 | none; 2 quoted equilibria still to check |
+| S0001 (Martínez-Prieto 2020) | 2 | 1 | yes | 2026-11-28 | none; 2 quoted equilibria checked 2026-11-29 |
 | S0002 (Iwanojko 2026) | 11 | 4 | yes | 2026-11-28 | heating mode confirmed (flag removed) |
 | S0003 (Festa 2024) | 8 | 4 | yes | 2026-11-28 | none to values; WHSV basis noted |
-| S0004 (Zhang 2022) | 5 | 5 | yes | 2026-11-29 | none; 7 quoted equilibria still to check |
-| S0005 (Niu 2024) | 8 | 4 | no | | |
+| S0004 (Zhang 2022) | 5 | 5 | yes | 2026-11-29 | none; 7 quoted equilibria checked 2026-11-29 |
+| S0005 (Niu 2024) | 8 | 4 | yes | 2026-11-29 | none |
 | S0006 (Ye 2024) | 14 | 6 | no | | |
 | S0007 (Wang 2022) | 29 | 1 | no | | |
 | S0008 (Nakaya 2020) | 4 | 2 | no | | |
@@ -64,3 +64,15 @@ Each entry: date, row ID, what was checked, result, and any correction (old valu
 ### 2026-11-29: Gap found in the verification workbook
 
 The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements and catalysts but not the equilibrium conversions that papers print (`quoted_equilibria.csv`, 11 rows from S0001, S0004, S0008 and S0012). A tab for them has been added. The 2 rows from S0001 and 7 from S0004 are still to be checked; until they are, those two papers are verified for their measurements and catalysts only. S0017, S0002 and S0003 print no equilibrium values, so they are unaffected.
+
+### 2026-11-29: Quoted equilibria of S0001 and S0004, checked by SL
+
+- S0001-Q01 and Q02 (Table 1) and S0004-Q01 to Q07 (Table 2): temperature, feed and quoted equilibrium conversion checked against each paper. All 9 match. No corrections. S0001 and S0004 are now verified in full.
+
+### 2026-11-29: S0005 (Niu et al., Molecules, 2024), verified by SL
+
+- Rows S0005-C01-M01 to S0005-C04-M02 (Table 2, initial and final): every value checked against the paper. All 8 match. No corrections.
+- Catalysts S0005-C01 to C04: all match (Pt and Sn loadings are not reported in the paper).
+- Feed: the Methods feed (16% C3H8, 20% H2, balance N2) is kept over the Fig. 5 caption (C3H8:N2 = 1:5); the conflict stays flagged.
+- Deactivation constants: kept as printed, with the QA warning that they are about 60 to 80 times smaller than the paper's own formula gives from its Table 2 conversions.
+- Run length: final time on stream kept at about 4 h, as the text states.

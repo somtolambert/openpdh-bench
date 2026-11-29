@@ -95,6 +95,7 @@ Numbers and facts are recorded with credit to the paper. Text, figures, and tabl
 | Maintainer's own paper (S0017) | Included, with disclosure. Reactor pressure confirmed atmospheric. |
 | S0017 catalyst mass (28 Nov 2026) | 64.3 mg (RF) and 61.0 mg (conventional) are the whole washcoat mass (Pt/Al2O3 plus added Al2O3 and MWCNT-COOH); kept as the catalyst mass and noted, so computed space velocities for S0017 are per gram of washcoat. |
 | S0017 selectivity basis (28 Nov 2026) | Molar basis (per mol propane converted), as entered. |
+| S0005 feed, kd and run length (29 Nov 2026) | Methods feed kept over the figure caption; reported kd kept as printed with a warning; final time on stream kept at about 4 h. |
 | S0003 space velocity (28 Nov 2026) | Paper's WHSV of 4 h-1 is on total feed mass; converted to the benchmark's propane basis (3.63 h-1), with the stated value kept in the notes. General rule confirmed: space velocities are put on the propane basis wherever the paper gives enough to convert. |
 | S0002 pressure and heating (28 Nov 2026) | "1 bar" kept as gauge, 2.01325 bar absolute; heating confirmed as a tubular furnace (`conventional`). |
 | S0001 temperature and conversion (28 Nov 2026) | Temperature basis kept as `bed_thermocouple`; conversions taken from Table 1, not the rounded text. |
