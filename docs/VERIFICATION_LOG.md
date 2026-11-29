@@ -7,7 +7,7 @@
 | Paper | Rows | Catalysts | Verified | Date | Corrections |
 |---|---|---|---|---|---|
 | S0001 (Martínez-Prieto 2020) | 2 | 1 | yes | 2026-11-28 | none |
-| S0002 (Iwanojko 2026) | 11 | 4 | no | | |
+| S0002 (Iwanojko 2026) | 11 | 4 | yes | 2026-11-28 | heating mode confirmed (flag removed) |
 | S0003 (Festa 2024) | 8 | 4 | no | | |
 | S0004 (Zhang 2022) | 5 | 5 | no | | |
 | S0005 (Niu 2024) | 8 | 4 | no | | |
@@ -42,3 +42,10 @@ Each entry: date, row ID, what was checked, result, and any correction (old valu
 - Rows S0001-C01-M01 and M02 (Table 1, PDH rows at 44 and 65 mT): every value checked against the paper. Both match. No corrections.
 - Catalyst S0001-C01: matches. No correction.
 - Temperature basis: kept as bed thermocouple (the measured value, which the authors note may be below the catalyst-surface temperature); conversions kept from Table 1 rather than the rounded text.
+
+### 2026-11-28: S0002 (Iwanojko et al., Chemical Science, 2026), verified by SL
+
+- Rows S0002-C01-M01 to S0002-C04-M02 (Table 3, 0.2, 2 and 30 h): every value checked against the paper. All 11 match. No value corrections.
+- Catalysts S0002-C01 to C04 (measured loadings, SiO2-700 support, SOMC synthesis, H2 pretreatment at 600 C): all match.
+- Heating mode: a tubular furnace was used, so `conventional` is now confirmed; the `heating_mode_inferred` flag is removed from all 11 rows and a note added.
+- Pressure: kept as 1 bar gauge (2.01325 bar absolute).

@@ -1,6 +1,6 @@
 source_id,doi,first_author,year,journal,open_access,curated_by,extraction_date,verified_by,verified_date,notes
 S0001,10.1021/acsanm.0c01392,Martínez-Prieto,2020,ACS Applied Nano Materials,TRUE,SL,2026-10-19,SL,2026-11-28,"Magnetically induced (induction) heating; Europe PMC PMC7386363. Bed contains magnetic heating agents (FeCo@C, Co@C) carrying PtSn."
-S0002,10.1039/d6sc02757a,Iwanojko,2026,Chemical Science,TRUE,SL,2026-10-19,,,Europe PMC PMC13456048. SOMC-prepared PtxSn/SiO2 series.
+S0002,10.1039/d6sc02757a,Iwanojko,2026,Chemical Science,TRUE,SL,2026-10-19,SL,2026-11-28,Europe PMC PMC13456048. SOMC-prepared PtxSn/SiO2 series.
 S0003,10.1021/acs.iecr.3c04089,Festa,2024,Industrial & Engineering Chemistry Research,TRUE,SL,2026-10-19,,,"Europe PMC PMC11440506. 13.5 g pellet-scale tests, steam co-feed (C3H8/H2O = 8/2). Paper WHSV is on total feed mass; propane-basis WHSV computed here."
 S0004,10.3390/ijms232112724,Zhang,2022,International Journal of Molecular Sciences,TRUE,SL,2026-10-19,,,"Europe PMC PMC9695521. Authors list their own equilibrium conversion (40.8% at 590 C, pure propane) in Table 2."
 S0005,10.3390/molecules29132959,Niu,2024,Molecules,TRUE,SL,2026-10-19,,,Europe PMC PMC11243666. Feed conflict: Methods give 16% C3H8 / 20% H2 / N2; Fig. 5 caption gives C3H8:N2 = 1:5. Methods feed entered. Reported kd (0.0024 h-1 etc.) is about 60x smaller than the paper's own formula gives from its Table 2 conversions over ~4 h; units may be min-1.

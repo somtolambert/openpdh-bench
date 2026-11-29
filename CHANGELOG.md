@@ -3,6 +3,7 @@
 ## Unreleased (v1.0.1, in progress)
 
 - Verification marks reset. In v1.0.0 every paper was marked as verified (`verified_by`) when the release was approved, before a row-by-row check of each paper against its source had been done. The marks are now cleared and are being re-entered paper by paper as each one is verified row by row; progress and every correction are recorded in `docs/VERIFICATION_LOG.md`.
+- S0002 verified row by row (11 rows, 4 catalysts): no value corrections; heating mode confirmed as a tubular furnace, so its inferred-heating flag is removed.
 - S0001 verified row by row (2 rows, 1 catalyst): no corrections.
 - S0017 verified row by row (16 rows, 1 catalyst): no value corrections; row notes now state that the catalyst mass is the whole washcoat and describe where each temperature was measured.
 
