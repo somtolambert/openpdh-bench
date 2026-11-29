@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 | S0001 (Martínez-Prieto 2020) | 2 | 1 | yes | 2026-11-28 | none |
 | S0002 (Iwanojko 2026) | 11 | 4 | yes | 2026-11-28 | heating mode confirmed (flag removed) |
-| S0003 (Festa 2024) | 8 | 4 | no | | |
+| S0003 (Festa 2024) | 8 | 4 | yes | 2026-11-28 | none to values; WHSV basis noted |
 | S0004 (Zhang 2022) | 5 | 5 | no | | |
 | S0005 (Niu 2024) | 8 | 4 | no | | |
 | S0006 (Ye 2024) | 14 | 6 | no | | |
@@ -49,3 +49,9 @@ Each entry: date, row ID, what was checked, result, and any correction (old valu
 - Catalysts S0002-C01 to C04 (measured loadings, SiO2-700 support, SOMC synthesis, H2 pretreatment at 600 C): all match.
 - Heating mode: a tubular furnace was used, so `conventional` is now confirmed; the `heating_mode_inferred` flag is removed from all 11 rows and a note added.
 - Pressure: kept as 1 bar gauge (2.01325 bar absolute).
+
+### 2026-11-28: S0003 (Festa et al., Industrial & Engineering Chemistry Research, 2024), verified by SL
+
+- Rows S0003-C01-M01 to S0003-C03-M03 (text and Tables 1 and 3): every value checked against the paper. All 8 match.
+- Catalysts S0003-C01 to C04: all match.
+- Space velocity: the paper states WHSV = 4 h-1 on the total feed (propane + steam). Kept on the benchmark's propane basis (3.63 h-1) so it compares with other studies; the paper's stated value and basis are now in each row's notes.
