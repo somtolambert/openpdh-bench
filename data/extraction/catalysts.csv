@@ -23,7 +23,7 @@ S0006-C03,S0006,Pt0.5Sn0.3/SiO2,Pt-Sn,Pt:0.5;Sn:0.3,nominal,SiO2,"atomic layer d
 S0006-C04,S0006,Pt0.5Sn0.6/SiO2,Pt-Sn,Pt:0.5;Sn:0.6,nominal,SiO2,"atomic layer deposition: SnOx ALD first, then Pt ALD","10% H2/Ar, 550 C, 1 h"
 S0006-C05,S0006,Pt0.5Sn1.1/SiO2,Pt-Sn,Pt:0.5;Sn:1.1,nominal,SiO2,"atomic layer deposition: SnOx ALD first, then Pt ALD","10% H2/Ar, 550 C, 1 h"
 S0006-C06,S0006,Pt0.5Sn2.0/SiO2,Pt-Sn,Pt:0.5;Sn:2.0,nominal,SiO2,"atomic layer deposition: SnOx ALD first, then Pt ALD","10% H2/Ar, 550 C, 1 h"
-S0007-C01,S0007,Pt-Sn-K/Al2O3,Pt-Sn,Pt:na;Sn:na;K:na,unreported,theta-Al2O3 balls (ground <0.125 mm),"co-impregnation H2PtCl6, SnCl4, KCl; calcined 500 C","H2, 550 C, 100 min"
+S0007-C01,S0007,Pt-Sn-K/Al2O3,Pt-Sn,Pt:0.27;Sn:0.13;K:0.1,measured,theta-Al2O3 balls (ground <0.125 mm),"co-impregnation H2PtCl6, SnCl4, KCl; calcined 500 C; ICP-AES (Section 3.1) also shows a trace of Fe","H2, 550 C, 100 min"
 S0008-C01,S0008,PtGa/SiO2,Pt-Ga,Pt:3;Ga:na,nominal,SiO2,pore-filling co-impregnation; intermetallic PtGa (Pt/Ga = 1 atomic),
 S0008-C02,S0008,PtGa-Pb/SiO2 (Pt/Pb = 2),Pt-Ga,Pt:3;Ga:na;Pb:na,nominal,SiO2,PtGa/SiO2 then Pb deposition (Pt/Pb = 2 atomic),
 S0009-C01,S0009,[(SiO)3Ga(XOSi)] (3),GaOx,Ga:na,unreported,SiO2-700,"surface organometallic chemistry: Ga(OSi(OtBu)3)3(THF) grafted, then thermolysis",

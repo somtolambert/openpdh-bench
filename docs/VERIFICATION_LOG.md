@@ -12,7 +12,7 @@
 | S0004 (Zhang 2022) | 5 | 5 | yes | 2026-11-29 | none; 7 quoted equilibria checked 2026-11-29 |
 | S0005 (Niu 2024) | 8 | 4 | yes | 2026-11-29 | none |
 | S0006 (Ye 2024) | 14 | 6 | yes | 2026-11-29 | pressure now stated, not assumed |
-| S0007 (Wang 2022) | 29 | 1 | no | | |
+| S0007 (Wang 2022) | 29 | 1 | yes | 2026-11-29 | 1 catalyst correction (loadings) |
 | S0008 (Nakaya 2020) | 4 | 2 | no | | |
 | S0009 (Searles 2017) | 2 | 1 | no | | |
 | S0010 (Zhao 2021) | 3 | 2 | no | | |
@@ -85,3 +85,9 @@ The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements a
 - The three 550 C initial conversions above the equilibrium ceiling (S0006-C01-M01, C03-M01, C04-M01) are kept as printed, with their flag.
 - S0006-C04-M03 (600 C): the caption flow (30 mL/min) and stated WHSV (17.7 h-1) are kept; the conflict with the Methods flow stays flagged.
 - Approximate and lower-bound values are kept with their flags; the same rule applies to the other papers that give approximate values.
+
+### 2026-11-29: S0007 (Wang et al., ACS Omega, 2022), verified by SL
+
+- Rows S0007-C01-M01 to M29 (Table 2, experiments 1 to 29): every value checked against the paper. All 29 match. No value corrections.
+- **Correction, catalyst S0007-C01:** loadings were entered as not reported. Section 3.1 (Catalyst Properties) gives ICP-AES results of 0.27 wt% Pt, 0.13 wt% Sn and 0.1 wt% K, with a trace of Fe. `active_elements` changed from `Pt:na;Sn:na;K:na` to `Pt:0.27;Sn:0.13;K:0.1`, `loading_basis` from `unreported` to `measured`, and the trace Fe noted in `synthesis`.
+- Sulfur (DMDS) and propylene co-feeds: all 29 runs kept; the propylene co-feed stays in the ceiling and the temperature stays labelled as the set point.
