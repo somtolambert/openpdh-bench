@@ -14,7 +14,7 @@
 | S0006 (Ye 2024) | 14 | 6 | yes | 2026-11-29 | pressure now stated, not assumed |
 | S0007 (Wang 2022) | 29 | 1 | yes | 2026-11-29 | 1 catalyst correction (loadings) |
 | S0008 (Nakaya 2020) | 4 | 2 | yes | 2026-11-29 | quoted equilibrium relabelled as a propylene yield |
-| S0009 (Searles 2017) | 2 | 1 | no | | |
+| S0009 (Searles 2017) | 2 | 1 | yes | 2026-11-29 | Ga loading added from elemental analysis |
 | S0010 (Zhao 2021) | 3 | 2 | no | | |
 | S0011 (Golubina 2022) | 6 | 2 | no | | |
 | S0012 (Cheng 2025) | 13 | 7 | no | | |
@@ -98,3 +98,9 @@ The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements a
 - Catalysts S0008-C01 and C02: both match.
 - The 650 C run's "37 to 38% for several hours" stays entered as 37% at the start of the run, flagged as a range.
 - **Correction, quoted equilibrium S0008-Q01:** the paper's "about 60%" is an equilibrium propylene *yield*, not an equilibrium propane conversion. The quoted-equilibrium table could only hold a conversion, so it now has a `quantity` column (`conversion` or `propylene_yield`), and the value column is renamed `quoted_value_pct`. S0008-Q01 is labelled `propylene_yield`; the other 10 quoted values are conversions. The check compares like with like: in the single-reaction ceiling every converted propane becomes propylene, so its equilibrium propylene yield equals its equilibrium conversion (67.7% here). The paper's lower 60% may count side products, which the single-reaction ceiling leaves out.
+
+### 2026-11-29: S0009 (Searles et al., 2017), verified by SL
+
+- Rows S0009-C01-M01 and M02 (PDH paragraph of the Results, Fig. 4): both match. No value corrections.
+- Catalyst S0009-C01: matches. **Addition from the maintainer's note:** the Supporting Information synthesis of material 3 gives elemental analysis Ga 1.45 wt%, so the Ga loading is now entered as `Ga:1.45`, `measured` (previously not reported). The synthesis entry now names the thermolysis conditions (high vacuum, stepwise to 500 C, 10 h at 500 C).
+- Decisions J17 and J18 ruled "keep as entered" for every paper they touch: when a paper does not name its heating method and a tube furnace is implied, heating is `conventional` with the flag `heating_mode_inferred` (72 rows); an "initial" value with no stated time is entered at time on stream 0.

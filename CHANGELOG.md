@@ -3,6 +3,7 @@
 ## Unreleased (v1.0.1, in progress)
 
 - Verification marks reset. In v1.0.0 every paper was marked as verified (`verified_by`) when the release was approved, before a row-by-row check of each paper against its source had been done. The marks are now cleared and are being re-entered paper by paper as each one is verified row by row; progress and every correction are recorded in `docs/VERIFICATION_LOG.md`.
+- S0009 verified row by row (2 rows, 1 catalyst): no value corrections; Ga loading of S0009-C01 added from the SI elemental analysis (1.45 wt%, measured). Inferred heating mode and time-0 initial points confirmed for all papers.
 - S0008 verified row by row (4 rows, 2 catalysts): no value corrections.
 - Quoted equilibria now record which quantity the paper quoted: new required column `quantity` (`conversion` or `propylene_yield`), and `X_eq_quoted_pct` renamed `quoted_value_pct`. S0008's value is an equilibrium propylene yield and is now labelled and compared as one; the processed check column is renamed `this_calc_same_quantity_pct`.
 - S0007 verified row by row (29 rows, 1 catalyst): catalyst loadings corrected from "not reported" to the ICP-AES values in Section 3.1 (0.27 wt% Pt, 0.13 wt% Sn, 0.1 wt% K); all 29 runs kept.
