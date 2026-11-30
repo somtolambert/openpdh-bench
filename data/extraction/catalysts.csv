@@ -27,8 +27,8 @@ S0007-C01,S0007,Pt-Sn-K/Al2O3,Pt-Sn,Pt:0.27;Sn:0.13;K:0.1,measured,theta-Al2O3 b
 S0008-C01,S0008,PtGa/SiO2,Pt-Ga,Pt:3;Ga:na,nominal,SiO2,pore-filling co-impregnation; intermetallic PtGa (Pt/Ga = 1 atomic),
 S0008-C02,S0008,PtGa-Pb/SiO2 (Pt/Pb = 2),Pt-Ga,Pt:3;Ga:na;Pb:na,nominal,SiO2,PtGa/SiO2 then Pb deposition (Pt/Pb = 2 atomic),
 S0009-C01,S0009,[(SiO)3Ga(XOSi)] (3),GaOx,Ga:1.45,measured,SiO2-700,"surface organometallic chemistry: Ga(OSi(OtBu)3)3(THF) grafted on SiO2-700, then thermolysis under high vacuum, stepwise to 500 C (10 h at 500 C)",
-S0010-C01,S0010,ZnO-S-1_1 (oxidatively treated),ZnOx,Zn:na,nominal,"silicalite-1 (S-1_1), physical mixture with ZnO (8 wt% ZnO)",,"air, 550 C, 1 h"
-S0010-C02,S0010,ZnO-S-1_1 (reductively treated),ZnOx,Zn:na,nominal,"silicalite-1 (S-1_1), physical mixture with ZnO (8 wt% ZnO)",,"H2/N2 = 1, 550 C, 1 h"
+S0010-C01,S0010,ZnO-S-1_1 (oxidatively treated),ZnOx,Zn:6.4,nominal,"silicalite-1 (S-1_1), physical mixture with ZnO (8 wt% ZnO)",,"air, 550 C, 1 h"
+S0010-C02,S0010,ZnO-S-1_1 (reductively treated),ZnOx,Zn:6.4,nominal,"silicalite-1 (S-1_1), physical mixture with ZnO (8 wt% ZnO)",,"H2/N2 = 1, 550 C, 1 h"
 S0011-C01,S0011,ZrSi,Zr,Zr:na,unreported,"ZrO2-SiO2 (one-pot, support only)",,
 S0011-C02,S0011,9CrZrSi,CrOx,Cr:9,nominal,ZrO2-SiO2 (one-pot),one-pot sol-gel CrOx-ZrO2-SiO2,
 S0012-C01,S0012,Pt@Sn-MFI,Pt-Sn,Pt:0.4;Sn:na,nominal,"nanosized MFI zeolite (hierarchical, wormhole pores)","one-pot synthesis, Sn/Pt = 3 atomic","10% H2/Ar, 550 C, 2 h"

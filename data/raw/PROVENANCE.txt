@@ -26,3 +26,4 @@
 2026-10-19 | PMC8576810.xml | 117832 bytes | sha256:c625baf6f1260008c381b16d6fedb23531ec3925323351609c1e4256df3c3848 | https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8576810/fullTextXML | full text for extraction only; not redistributed
 2026-10-19 | PMC11986894.xml | 100555 bytes | sha256:6a4952c71ef570d0aedd5400191671ea4b14dff459c05d1f99be9a0068e03ddc | https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11986894/fullTextXML | full text for extraction only; not redistributed
 2026-10-19 | PMC13191456.xml | 142911 bytes | sha256:a0a4527d8bde1f0df9b7c3210423738f6884a54079fa39f8a5316b30b1d10115 | https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13191456/fullTextXML | full text for extraction only; not redistributed
+2026-11-30 | PMC8580824.xml | 131819 bytes | sha256:f5acc59b0bca60828f1ec4c89643c13a82254517e7293a66c4eec32d8d18fe78 | https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8580824/fullTextXML | full text for extraction only; not redistributed
