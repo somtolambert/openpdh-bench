@@ -13,7 +13,7 @@
 | S0005 (Niu 2024) | 8 | 4 | yes | 2026-11-29 | none |
 | S0006 (Ye 2024) | 14 | 6 | yes | 2026-11-29 | pressure now stated, not assumed |
 | S0007 (Wang 2022) | 29 | 1 | yes | 2026-11-29 | 1 catalyst correction (loadings) |
-| S0008 (Nakaya 2020) | 4 | 2 | no | | |
+| S0008 (Nakaya 2020) | 4 | 2 | yes | 2026-11-29 | quoted equilibrium relabelled as a propylene yield |
 | S0009 (Searles 2017) | 2 | 1 | no | | |
 | S0010 (Zhao 2021) | 3 | 2 | no | | |
 | S0011 (Golubina 2022) | 6 | 2 | no | | |
@@ -91,3 +91,10 @@ The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements a
 - Rows S0007-C01-M01 to M29 (Table 2, experiments 1 to 29): every value checked against the paper. All 29 match. No value corrections.
 - **Correction, catalyst S0007-C01:** loadings were entered as not reported. Section 3.1 (Catalyst Properties) gives ICP-AES results of 0.27 wt% Pt, 0.13 wt% Sn and 0.1 wt% K, with a trace of Fe. `active_elements` changed from `Pt:na;Sn:na;K:na` to `Pt:0.27;Sn:0.13;K:0.1`, `loading_basis` from `unreported` to `measured`, and the trace Fe noted in `synthesis`.
 - Sulfur (DMDS) and propylene co-feeds: all 29 runs kept; the propylene co-feed stays in the ceiling and the temperature stays labelled as the set point.
+
+### 2026-11-29: S0008 (Nakaya et al., Nature Communications, 2020), verified by SL
+
+- Rows S0008-C01-M01 to S0008-C02-M03 (results text on Fig. 4 and Suppl. Fig. 14): every value checked against the paper. All 4 match. No value corrections.
+- Catalysts S0008-C01 and C02: both match.
+- The 650 C run's "37 to 38% for several hours" stays entered as 37% at the start of the run, flagged as a range.
+- **Correction, quoted equilibrium S0008-Q01:** the paper's "about 60%" is an equilibrium propylene *yield*, not an equilibrium propane conversion. The quoted-equilibrium table could only hold a conversion, so it now has a `quantity` column (`conversion` or `propylene_yield`), and the value column is renamed `quoted_value_pct`. S0008-Q01 is labelled `propylene_yield`; the other 10 quoted values are conversions. The check compares like with like: in the single-reaction ceiling every converted propane becomes propylene, so its equilibrium propylene yield equals its equilibrium conversion (67.7% here). The paper's lower 60% may count side products, which the single-reaction ceiling leaves out.

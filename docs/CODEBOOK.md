@@ -81,7 +81,8 @@
 | `pressure_assumed` | bool |  | yes | TRUE if atmospheric was assumed. |  |
 | `y_C3H8_in` | float | mole fraction | yes | Propane inlet mole fraction. | 0.001 to 1 |
 | `y_H2_in` | float | mole fraction | yes | Hydrogen inlet mole fraction. | 0 to 0.99 |
-| `X_eq_quoted_pct` | float | % | yes | Equilibrium conversion as printed. | 0 to 100 |
+| `quantity` | enum |  | yes | What the paper's equilibrium value is: propane conversion, or propylene yield. Never assume a printed equilibrium value is a conversion; record what the paper says it is. | `conversion`, `propylene_yield` |
+| `quoted_value_pct` | float | % | yes | The equilibrium value as printed, in percent, of the quantity named in `quantity`. | 0 to 100 |
 | `method_stated` | str |  | no | How the paper says it computed the value, if stated. |  |
 | `notes` | str |  | no | Free text. |  |
 

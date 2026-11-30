@@ -7,3 +7,5 @@
 - **v1.0 (target January 2027):** the extracted dataset, codebook, provenance log and CC BY 4.0 license archived on Zenodo with a DOI.
 - **v1.1 (target June 2027):** equilibrium-normalized comparison layer documented and released: approach-to-equilibrium, the common deactivation constant, and computed space velocities, with a figure placing every catalyst against the ceiling.
 - **Later:** a short data paper (for example *Scientific Data* or *Data in Brief*); a contribution template so other labs can submit their own results; separate ceilings for membrane and chemical-looping reactors; a full-equilibrium variant including cracking products.
+
+- **Preprint, before posting:** regenerate every number from the verified v1.0.1 data, and reword the quoted-equilibrium section: of the 11 printed equilibrium values, 10 are conversions and 1 (S0008) is a propylene yield, so the text must not call all 11 conversions.

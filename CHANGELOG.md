@@ -3,6 +3,8 @@
 ## Unreleased (v1.0.1, in progress)
 
 - Verification marks reset. In v1.0.0 every paper was marked as verified (`verified_by`) when the release was approved, before a row-by-row check of each paper against its source had been done. The marks are now cleared and are being re-entered paper by paper as each one is verified row by row; progress and every correction are recorded in `docs/VERIFICATION_LOG.md`.
+- S0008 verified row by row (4 rows, 2 catalysts): no value corrections.
+- Quoted equilibria now record which quantity the paper quoted: new required column `quantity` (`conversion` or `propylene_yield`), and `X_eq_quoted_pct` renamed `quoted_value_pct`. S0008's value is an equilibrium propylene yield and is now labelled and compared as one; the processed check column is renamed `this_calc_same_quantity_pct`.
 - S0007 verified row by row (29 rows, 1 catalyst): catalyst loadings corrected from "not reported" to the ICP-AES values in Section 3.1 (0.27 wt% Pt, 0.13 wt% Sn, 0.1 wt% K); all 29 runs kept.
 - S0006 verified row by row (14 rows, 6 catalysts): no value corrections; pressure is now marked as stated (Section 2.3) rather than assumed, and the reactor and catalyst dilution are noted. The three above-ceiling rows are kept and flagged, and approximate values are kept and flagged here and in every other paper.
 - S0005 verified row by row (8 rows, 4 catalysts): no corrections; the Methods feed, the printed kd values (with their warning) and the 4 h run length are kept.

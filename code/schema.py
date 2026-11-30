@@ -99,7 +99,10 @@ QUOTED_EQ = [
     ("pressure_assumed", "bool", "", True, "TRUE if atmospheric was assumed.", None),
     ("y_C3H8_in", "float", "mole fraction", True, "Propane inlet mole fraction.", (0.001, 1)),
     ("y_H2_in", "float", "mole fraction", True, "Hydrogen inlet mole fraction.", (0, 0.99)),
-    ("X_eq_quoted_pct", "float", "%", True, "Equilibrium conversion as printed.", (0, 100)),
+    ("quantity", "enum", "", True, "What the paper's equilibrium value is: propane conversion, or propylene yield. "
+     "Never assume a printed equilibrium value is a conversion; record what the paper says it is.",
+     ["conversion", "propylene_yield"]),
+    ("quoted_value_pct", "float", "%", True, "The equilibrium value as printed, in percent, of the quantity named in `quantity`.", (0, 100)),
     ("method_stated", "str", "", False, "How the paper says it computed the value, if stated.", None),
     ("notes", "str", "", False, "Free text.", None),
 ]

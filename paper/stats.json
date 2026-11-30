@@ -53,8 +53,12 @@
       "Pt-Zn": 12,
       "Co": 3
     },
-    "n_sources_verified": 8,
+    "n_sources_verified": 9,
     "n_quoted_equilibria": 11,
-    "n_quoted_equilibria_off_by_more_than_2pp": 5
+    "n_quoted_equilibria_off_by_more_than_2pp": 5,
+    "n_quoted_equilibria_by_quantity": {
+      "conversion": 10,
+      "propylene_yield": 1
+    }
   }
 }

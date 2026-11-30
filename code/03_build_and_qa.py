@@ -168,12 +168,15 @@ def main():
             ours = eq.eq_conversion(q["temperature_C"], q["pressure_bar"], q["y_C3H8_in"], q["y_H2_in"]) * 100
         except (ValueError, TypeError):
             continue
-        diff = q["X_eq_quoted_pct"] - ours
-        qrows.append({**{k: q[k] for k, *_ in schema.QUOTED_EQ}, "X_eq_this_calc_pct": round(ours, 2),
+        # Reaction C3H8 = C3H6 + H2 is the only one in the ceiling, so at equilibrium every converted
+        # propane becomes propylene: the single-reaction equilibrium propylene yield equals X_eq.
+        diff = q["quoted_value_pct"] - ours
+        qrows.append({**{k: q[k] for k, *_ in schema.QUOTED_EQ}, "this_calc_same_quantity_pct": round(ours, 2),
                       "difference_pp": round(diff, 2)})
         if abs(diff) > 2:
             issues.append(("INFO", "quoted_equilibria", q["quote_id"],
-                           f"paper quotes {q['X_eq_quoted_pct']}% but single-reaction equilibrium is {ours:.1f}% "
+                           f"paper quotes an equilibrium {q['quantity'].replace('_', ' ')} of {q['quoted_value_pct']}% "
+                           f"but the single-reaction equilibrium {q['quantity'].replace('_', ' ')} is {ours:.1f}% "
                            f"({q['temperature_C']} C, {q['pressure_bar']} bar, y_C3H8={q['y_C3H8_in']}, y_H2={q['y_H2_in']})"))
 
     # Derived columns and physics checks
@@ -280,6 +283,7 @@ def main():
         "n_sources_verified": sum(1 for r in src if r["verified_by"]),
         "n_quoted_equilibria": len(qrows),
         "n_quoted_equilibria_off_by_more_than_2pp": counts["INFO"],
+        "n_quoted_equilibria_by_quantity": dict(Counter(q["quantity"] for q in qrows)),
     }
     with open(os.path.join(proc, "qa_report.txt"), "w", encoding="utf-8") as f:
         f.write("QA report: extracted catalyst data\n")

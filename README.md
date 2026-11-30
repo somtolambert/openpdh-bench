@@ -13,7 +13,7 @@ OpenPDH-Bench is a harmonized, versioned dataset of non-oxidative propane dehydr
 <!-- headline:start -->
 Equilibrium calculator: 18 of 18 checks pass (`data/processed/qa_equilibrium.txt`). Reaction enthalpy at 25 °C: 124.4 kJ/mol. For pure propane at 1 bar the ceiling is 31.0% at 550 °C, 48.9% at 600 °C and 67.4% at 650 °C; diluting to 10% propane raises the 600 °C ceiling to 80.8%.
 
-Catalyst data: 153 test points for 51 catalysts from 17 papers (8 of 17 verified row by row by the maintainer). 3 points sit above the equilibrium ceiling and are flagged.
+Catalyst data: 153 test points for 51 catalysts from 17 papers (9 of 17 verified row by row by the maintainer). 3 points sit above the equilibrium ceiling and are flagged.
 <!-- headline:end -->
 
 ![Each reported initial conversion against its own equilibrium ceiling](paper/figures/fig2_approach_to_equilibrium.png)
