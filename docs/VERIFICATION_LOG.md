@@ -16,7 +16,7 @@
 | S0008 (Nakaya 2020) | 4 | 2 | yes | 2026-11-29 | quoted equilibrium relabelled as a propylene yield |
 | S0009 (Searles 2017) | 2 | 1 | yes | 2026-11-29 | Ga loading added from elemental analysis |
 | S0010 (Zhao 2021) | 3 | 2 | yes | 2026-11-30 | pressure 1.2 bar stated (was assumed atmospheric) |
-| S0011 (Golubina 2022) | 6 | 2 | no | | |
+| S0011 (Golubina 2022) | 6 | 2 | yes | 2026-11-30 | no corrections |
 | S0012 (Cheng 2025) | 13 | 7 | no | | |
 | S0013 (Yuan 2024) | 6 | 2 | no | | |
 | S0014 (Rochlitz 2023) | 14 | 3 | no | | |
@@ -110,3 +110,8 @@ The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements a
 - Rows S0010-C01-M01, C01-M02 and C02-M01 (main text, Extended Data Fig. 1a): conversions, times, feed, flow and mass all match.
 - **Correction, all 3 rows (from the maintainer's note):** the Methods ("Catalytic tests") state a total pressure of 1.2 bar absolute. The rows had atmospheric pressure assumed (1.01325 bar). Now 1.2 bar, not assumed. The ceiling at 550 C, 40% propane drops from 42.1% to 39.4%; the reductively treated catalyst's "about 30%" is 0.76 of the corrected ceiling.
 - Catalysts S0010-C01 and C02: match. The maintainer's note quotes the ICP result of 1.2 wt% Zn for S-1_1(H2). In the paper, S-1_1(H2) is a different material: the silicalite-1 layer collected after a two-layer H2 treatment with ZnO upstream behind quartz wool. It is not the ZnO + S-1_1 physical mixture these two catalysts are, so 1.2 wt% is not entered for them. Their loading, previously not reported, is now Zn 6.4 wt% nominal: the paper's 8 wt% ZnO converted to Zn (8 x 65.38/81.38); the support entry keeps "8 wt% ZnO" as printed.
+
+### 2026-11-30: S0011 (Golubina et al., Molecules, 2022), verified by SL
+
+- Rows S0011-C01-M01 to C02-M03 (Section 2.2 text and Fig. 6): all 6 match. No value corrections. Pressure 1 bar as stated; the 9CrZrSi values stay entered as approximate text values (J10); the initial points with no stated time stay at time 0 (J18).
+- Catalysts S0011-C01 (ZrSi support) and C02 (9CrZrSi): both match.

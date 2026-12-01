@@ -3,6 +3,7 @@
 ## Unreleased (v1.0.1, in progress)
 
 - Verification marks reset. In v1.0.0 every paper was marked as verified (`verified_by`) when the release was approved, before a row-by-row check of each paper against its source had been done. The marks are now cleared and are being re-entered paper by paper as each one is verified row by row; progress and every correction are recorded in `docs/VERIFICATION_LOG.md`.
+- S0011 verified row by row (6 rows, 2 catalysts): no corrections.
 - S0010 verified row by row (3 rows, 2 catalysts): pressure corrected from assumed atmospheric to the stated 1.2 bar absolute (ceiling 42.1% to 39.4%); Zn loading of both catalysts entered as 6.4 wt% nominal from the printed 8 wt% ZnO.
 - S0009 verified row by row (2 rows, 1 catalyst): no value corrections; Ga loading of S0009-C01 added from the SI elemental analysis (1.45 wt%, measured). Inferred heating mode and time-0 initial points confirmed for all papers.
 - S0008 verified row by row (4 rows, 2 catalysts): no value corrections.
