@@ -9,4 +9,4 @@ S0004-Q05,S0004,"Table 2, row 4SnPt/SiO2 [53]",500,1.01325,TRUE,0.02,0.03,conver
 S0004-Q06,S0004,"Table 2, row Pt-Sn/xAlSBA-15 [54]",600,1.01325,TRUE,0.2308,0,conversion,52.7,,Feed composition as printed in the table; pressure not stated.
 S0004-Q07,S0004,"Table 2, row Pt1Sn2/DMSN (this work)",590,1.01325,TRUE,1.0,0,conversion,40.8,,Feed composition as printed in the table; pressure not stated.
 S0008-Q01,S0008,"Results, PDH paragraph (Suppl. Fig. 9)",600,1.01325,FALSE,0.0798,0.1022,propylene_yield,60,not stated in main text,"The paper quotes this as the equilibrium propylene yield (about 60%), not as an equilibrium propane conversion (confirmed by the maintainer)."
-S0012-Q01,S0012,"Results, PDH section (Suppl. Fig. 6)",550,1.01325,TRUE,0.1,0,conversion,62.6,not stated in main text,
+S0012-Q01,S0012,"Results, PDH section (Suppl. Fig. 6)",550,1.01325,TRUE,0.1,0,conversion,62.6,Aspen Plus (Suppl. Fig. 6 caption),"Caption: equilibrium propane conversion against temperature, calculated with Aspen Plus, propane partial pressure fixed at 0.10."

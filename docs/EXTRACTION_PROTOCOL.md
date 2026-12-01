@@ -95,6 +95,7 @@ Numbers and facts are recorded with credit to the paper. Text, figures, and tabl
 | Maintainer's own paper (S0017) | Included, with disclosure. Reactor pressure confirmed atmospheric. |
 | S0017 catalyst mass (28 Nov 2026) | 64.3 mg (RF) and 61.0 mg (conventional) are the whole washcoat mass (Pt/Al2O3 plus added Al2O3 and MWCNT-COOH); kept as the catalyst mass and noted, so computed space velocities for S0017 are per gram of washcoat. |
 | S0017 selectivity basis (28 Nov 2026) | Molar basis (per mol propane converted), as entered. |
+| S0012 space velocity (1 Dec 2026) | GHSV in mL gas per g catalyst per hour converted to WHSV on the propane basis at STP, marked `computed`. |
 | S0010 pressure and Zn loading (30 Nov 2026) | Pressure 1.2 bar absolute as stated in the Methods. Zn loading of the physical mixtures entered as 6.4 wt% nominal, converted from the printed 8 wt% ZnO; the 1.2 wt% ICP value belongs to the separate S-1_1(H2) material and is not used. |
 | Inferred heating mode (29 Nov 2026) | When a paper does not name its heating method and a tube furnace is implied, heating is `conventional`, flagged `heating_mode_inferred`. |
 | Initial values with no stated time (29 Nov 2026) | Entered at time on stream 0. |
