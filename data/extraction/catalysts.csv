@@ -39,7 +39,7 @@ S0012-C05,S0012,PtSn/SiO2,Pt-Sn,Pt:na;Sn:na,nominal,SiO2,conventional impregnati
 S0012-C06,S0012,PtSn/Al2O3 (commercial mimic),Pt-Sn,Pt:na;Sn:na,nominal,Al2O3,conventional impregnation,
 S0012-C07,S0012,PtSn/MFI,Pt-Sn,Pt:na;Sn:na,nominal,MFI zeolite,conventional impregnation,
 S0013-C01,S0013,"Pt/In-ZSM-5 (1Pt, In/Al = 1.0)",Pt-In,Pt:1;In:na,nominal,ZSM-5 with extra-framework In+ (solid-state In exchange),"IWI of Pt on In-ZSM-5, calcination",
-S0013-C02,S0013,Pt/In-Si-MFI,Pt-In,Pt:na;In:na,nominal,siliceous MFI (Si-MFI),,
+S0013-C02,S0013,Pt/In-Si-MFI,Pt-In,Pt:1;In:4.5,nominal,siliceous MFI (Si-MFI),"two-step: In/Si-MFI (4.5 wt% In, same In method as In-ZSM-5) reduced at 550 C, then Pt precursor introduced (1 wt% Pt); In loading is that of In/Si-MFI before Pt addition",
 S0014-C01,S0014,PtTi/SiO2,Pt-other,Pt:3.46;Ti:0.59,measured,SiO2-700,surface organometallic chemistry,
 S0014-C02,S0014,PtZn/SiO2,Pt-Zn,Pt:3.13;Zn:1.63,measured,SiO2-700,surface organometallic chemistry,
 S0014-C03,S0014,PtZnTi/SiO2,Pt-Zn,Pt:2.95;Zn:1.53;Ti:0.58,measured,SiO2-700,surface organometallic chemistry,

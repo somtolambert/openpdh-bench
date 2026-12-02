@@ -18,7 +18,7 @@
 | S0010 (Zhao 2021) | 3 | 2 | yes | 2026-11-30 | pressure 1.2 bar stated (was assumed atmospheric) |
 | S0011 (Golubina 2022) | 6 | 2 | yes | 2026-11-30 | no corrections |
 | S0012 (Cheng 2025) | 13 | 7 | yes | 2026-12-01 | Sn loading and one yield added; equilibrium method recorded |
-| S0013 (Yuan 2024) | 6 | 2 | no | | |
+| S0013 (Yuan 2024) | 6 | 2 | yes | 2026-12-01 | Pt and In loadings of C02 added |
 | S0014 (Rochlitz 2023) | 14 | 3 | no | | |
 | S0015 (Raman 2021) | 9 | 3 | no | | |
 | S0016 (Zhao 2026) | 3 | 3 | no | | |
@@ -123,3 +123,9 @@ The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements a
 - Catalysts: all 7 match. **Addition, S0012-C01:** the Methods give the Pt and Sn amounts in Pt@Sn-MFI as 0.4 and 0.8 wt%; Sn, previously not reported, is now 0.8.
 - Quoted equilibrium S0012-Q01: matches, and is an equilibrium propane conversion. **Addition:** the Suppl. Fig. 6 caption says it was calculated with Aspen Plus at a propane partial pressure of 0.10; `method_stated` now records this. This project's single-reaction value is 63.6%, 1.0 point above the paper's 62.6%.
 - Decision J13 ruled "keep as entered": the paper's GHSV per gram of catalyst is converted to WHSV on the propane basis at STP.
+
+### 2026-12-01: S0013, verified by SL
+
+- Rows S0013-C01-M01 to C02-M02 (Results text, Fig. 2a, 2f, 2g): all 6 match. No value corrections.
+- Catalysts S0013-C01 and C02: both match. **Addition, S0013-C02 (from the maintainer's note on the Methods):** Pt/In-Si-MFI is 1 wt% Pt on In/Si-MFI of 4.5 wt% In, made by the same two-step method as Pt/In-ZSM-5 (In/Si-MFI reduced at 550 C, then the Pt precursor introduced). Loadings, previously not reported, are now Pt 1, In 4.5 (nominal); the In value is that of In/Si-MFI before Pt was added.
+- Decision J11 ruled "keep as entered": the captions' 20.3 kPa is the propane partial pressure (20 vol% propane in Ar at atmospheric total pressure), not the total pressure. The ceiling at 550 C stays 52.5%.
