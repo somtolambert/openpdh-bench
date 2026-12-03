@@ -20,7 +20,7 @@
 | S0012 (Cheng 2025) | 13 | 7 | yes | 2026-12-01 | Sn loading and one yield added; equilibrium method recorded |
 | S0013 (Yuan 2024) | 6 | 2 | yes | 2026-12-01 | Pt and In loadings of C02 added |
 | S0014 (Rochlitz 2023) | 14 | 3 | yes | 2026-12-02 | no corrections |
-| S0015 (Raman 2021) | 9 | 3 | no | | |
+| S0015 (Raman 2021) | 9 | 3 | yes | 2026-12-02 | no corrections |
 | S0016 (Zhao 2026) | 3 | 3 | no | | |
 | S0017 (Rout 2024) | 16 | 1 | yes | 2026-11-28 | none to values; 2 notes clarified |
 
@@ -135,3 +135,8 @@ The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements a
 - Rows S0014-C01-M01 to C03-M06 (Tables 2 and 3): all 14 match. No value corrections. Pressure stays 1 barg (2.01325 bar absolute) as stated; temperature basis bed thermocouple.
 - Catalysts S0014-C01 to C03: all 3 match (measured loadings).
 - Decision J14 ruled "keep as entered": the paper's WHSV per gram of Pt is converted to per gram of catalyst with each catalyst's measured Pt loading, marked `computed`.
+
+### 2026-12-02: S0015, verified by SL
+
+- Rows S0015-C01-M01 to C03-M03 (Table 3, 500, 550 and 600 C): all 9 match. No value corrections. Temperature basis stays `setpoint`; pressure assumed atmospheric.
+- Catalysts S0015-C01 to C03: all 3 match (measured Ga and Pt loadings).

@@ -3,6 +3,7 @@
 ## Unreleased (v1.0.1, in progress)
 
 - Verification marks reset. In v1.0.0 every paper was marked as verified (`verified_by`) when the release was approved, before a row-by-row check of each paper against its source had been done. The marks are now cleared and are being re-entered paper by paper as each one is verified row by row; progress and every correction are recorded in `docs/VERIFICATION_LOG.md`.
+- S0015 verified row by row (9 rows, 3 catalysts): no corrections.
 - S0014 verified row by row (14 rows, 3 catalysts): no corrections; WHSV per g Pt converted to per g catalyst confirmed.
 - S0013 verified row by row (6 rows, 2 catalysts): no value corrections; Pt (1 wt%) and In (4.5 wt%) loadings of S0013-C02 added from the Methods; 20.3 kPa confirmed as propane partial pressure.
 - S0012 verified row by row (13 rows, 7 catalysts, 1 quoted equilibrium): no value corrections; Sn loading of S0012-C01 (0.8 wt%) and the 12 h propylene yield of S0012-C02-M02 (6.7%) added from the paper; S0012-Q01 method recorded as Aspen Plus.
