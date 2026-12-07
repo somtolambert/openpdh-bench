@@ -95,6 +95,7 @@ Numbers and facts are recorded with credit to the paper. Text, figures, and tabl
 | Maintainer's own paper (S0017) | Included, with disclosure. Reactor pressure confirmed atmospheric. |
 | S0017 catalyst mass (28 Nov 2026) | 64.3 mg (RF) and 61.0 mg (conventional) are the whole washcoat mass (Pt/Al2O3 plus added Al2O3 and MWCNT-COOH); kept as the catalyst mass and noted, so computed space velocities for S0017 are per gram of washcoat. |
 | S0017 selectivity basis (28 Nov 2026) | Molar basis (per mol propane converted), as entered. |
+| S0016 space velocity (6 Dec 2026) | WHSV per g zeolite entered as reported, not converted to per g catalyst. |
 | S0014 space velocity (2 Dec 2026) | WHSV per g Pt converted to per g catalyst with the measured Pt loading, marked `computed`. |
 | S0013 pressure (1 Dec 2026) | Captions' 20.3 kPa read as propane partial pressure at atmospheric total pressure, not total pressure. |
 | S0012 space velocity (1 Dec 2026) | GHSV in mL gas per g catalyst per hour converted to WHSV on the propane basis at STP, marked `computed`. |

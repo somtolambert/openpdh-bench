@@ -21,7 +21,7 @@
 | S0013 (Yuan 2024) | 6 | 2 | yes | 2026-12-01 | Pt and In loadings of C02 added |
 | S0014 (Rochlitz 2023) | 14 | 3 | yes | 2026-12-02 | no corrections |
 | S0015 (Raman 2021) | 9 | 3 | yes | 2026-12-02 | no corrections |
-| S0016 (Zhao 2026) | 3 | 3 | no | | |
+| S0016 (Zhao 2026) | 3 | 3 | yes | 2026-12-06 | no corrections |
 | S0017 (Rout 2024) | 16 | 1 | yes | 2026-11-28 | none to values; 2 notes clarified |
 
 ## Checks and corrections
@@ -140,3 +140,11 @@ The workbook used for S0017, S0001, S0002, S0003 and S0004 listed measurements a
 
 - Rows S0015-C01-M01 to C03-M03 (Table 3, 500, 550 and 600 C): all 9 match. No value corrections. Temperature basis stays `setpoint`; pressure assumed atmospheric.
 - Catalysts S0015-C01 to C03: all 3 match (measured Ga and Pt loadings).
+
+### 2026-12-06: S0016 (Zhao et al., Chemical Science, 2026), verified by SL
+
+- Rows S0016-C01-M01, C02-M01 and C03-M01 (Results, thermometry and durability sections, Fig. 2a): all 3 match. No value corrections. The values stay entered as approximate text values (J10).
+- Catalysts S0016-C01 to C03: all 3 match.
+- Decision J15 ruled "keep as entered": the paper's WHSV per gram of zeolite is entered as reported, not converted to per gram of catalyst.
+
+With S0016, all 17 papers are verified row by row: 153 measurements, 51 catalysts and 11 quoted equilibrium values.
