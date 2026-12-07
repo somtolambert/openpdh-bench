@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased (v1.0.1, in progress)
+## v1.0.1 (2026-12-06)
+
+Every paper verified row by row by the maintainer against the source; see docs/VERIFICATION_LOG.md.
 
 - Verification marks reset. In v1.0.0 every paper was marked as verified (`verified_by`) when the release was approved, before a row-by-row check of each paper against its source had been done. The marks are now cleared and are being re-entered paper by paper as each one is verified row by row; progress and every correction are recorded in `docs/VERIFICATION_LOG.md`.
 - S0016 verified row by row (3 rows, 3 catalysts): no corrections; WHSV per g zeolite kept as reported. All 17 papers are now verified.

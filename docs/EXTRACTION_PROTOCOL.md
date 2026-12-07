@@ -2,7 +2,7 @@
 
 *Plain language: these are the rules for reading a number out of a paper and typing it into the benchmark. Following the same rules every time is what makes results from different labs comparable. Anyone, including you in two years, should be able to re-extract a paper and get the same row.*
 
-**Status: v1.0.0 (October 2026). Judgment calls below were confirmed by the maintainer; see the decision record at the end.**
+**Status: v1.0.1 (December 2026). Judgment calls below were confirmed by the maintainer; see the decision record at the end. Every paper has been verified row by row (section 10).**
 
 ## 1. Which papers are in scope
 

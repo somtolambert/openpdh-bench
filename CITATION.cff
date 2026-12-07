@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "OpenPDH-Bench: an open, equilibrium-referenced benchmark of propane dehydrogenation catalyst performance"
-version: "1.0.0"
-date-released: "2026-10-19"
+version: "1.0.1"
+date-released: "2026-12-06"
 authors:
   - family-names: "Lambert"
     given-names: "Somtochukwu"
