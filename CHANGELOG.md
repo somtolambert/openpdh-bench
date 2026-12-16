@@ -19,7 +19,7 @@ Every paper verified row by row by the maintainer against the source; see docs/V
 - S0006 verified row by row (14 rows, 6 catalysts): no value corrections; pressure is now marked as stated (Section 2.3) rather than assumed, and the reactor and catalyst dilution are noted. The three above-ceiling rows are kept and flagged, and approximate values are kept and flagged here and in every other paper.
 - S0005 verified row by row (8 rows, 4 catalysts): no corrections; the Methods feed, the printed kd values (with their warning) and the 4 h run length are kept.
 - Quoted equilibria of S0001 (2) and S0004 (7) checked: all match.
-- S0004 verified row by row (5 rows, 5 catalysts): no corrections. Its 7 quoted equilibrium values, and S0001's 2, were missing from the verification workbook and are still to be checked.
+- S0004 verified row by row (5 rows, 5 catalysts): no corrections. Its 7 quoted equilibrium values, and S0001's 2, were missing from the verification workbook at first; they were checked afterwards (see the S0001/S0004 quoted-equilibria line above).
 - S0003 verified row by row (8 rows, 4 catalysts): no value corrections; each row now records the paper's stated WHSV (4 h-1, total-feed basis) beside the propane-basis value.
 - S0002 verified row by row (11 rows, 4 catalysts): no value corrections; heating mode confirmed as a tubular furnace, so its inferred-heating flag is removed.
 - S0001 verified row by row (2 rows, 1 catalyst): no corrections.
