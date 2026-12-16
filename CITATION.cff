@@ -3,7 +3,15 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "OpenPDH-Bench: an open, equilibrium-referenced benchmark of propane dehydrogenation catalyst performance"
 version: "1.0.1"
-date-released: "2026-12-06"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.25307042"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25307042"
+    description: "Concept DOI: all versions, resolves to the latest"
+  - type: doi
+    value: "10.5281/zenodo.25307043"
+    description: "Version 1.0.1"
 authors:
   - family-names: "Lambert"
     given-names: "Somtochukwu"

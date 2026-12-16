@@ -1,6 +1,8 @@
 # Changelog
 
-## v1.0.1 (2026-12-06)
+## v1.0.1 (2026-12-16)
+
+Zenodo: https://doi.org/10.5281/zenodo.25307043 (all versions: https://doi.org/10.5281/zenodo.25307042).
 
 Every paper verified row by row by the maintainer against the source; see docs/VERIFICATION_LOG.md.
 

@@ -1,6 +1,8 @@
 # OpenPDH-Bench
 
-**Status:** v1.0.1, 6 December 2026: all 17 papers verified row by row by the maintainer (see [docs/VERIFICATION_LOG.md](docs/VERIFICATION_LOG.md)) | **Maintainer:** Somtochukwu Lambert, Independent Researcher, College Station, Texas ([ORCID 0009-0008-1386-6141](https://orcid.org/0009-0008-1386-6141)) | **License:** data and docs CC BY 4.0, code MIT
+[![DOI](https://zenodo.org/badge/github/1425901853.svg)](https://doi.org/10.5281/zenodo.25307042)
+
+**Status:** v1.0.1, 16 December 2026: all 17 papers verified row by row by the maintainer (see [docs/VERIFICATION_LOG.md](docs/VERIFICATION_LOG.md)) | **Maintainer:** Somtochukwu Lambert, Independent Researcher, College Station, Texas ([ORCID 0009-0008-1386-6141](https://orcid.org/0009-0008-1386-6141)) | **License:** data and docs CC BY 4.0, code MIT
 
 **In plain terms:** Propylene is a building block for plastics and chemicals, and turning propane into propylene ("propane dehydrogenation") is a large industry. Hundreds of papers report new catalysts for it, but every lab tests at different temperatures, pressures and dilutions, so their results can't be compared directly. OpenPDH-Bench collects published results into one open table and places each result against the highest conversion thermodynamics allows at that result's own conditions. It also records how the reactor was heated, including electrified methods such as induction and radio-frequency heating.
 
@@ -90,4 +92,11 @@ Found a wrong value, or want your own results included? Open an issue with the r
 
 ## Citation
 
-See `CITATION.cff`. A DOI is minted when this release is archived on Zenodo.
+Archived on Zenodo. Cite the version you used:
+
+- **All versions** (resolves to the latest): [10.5281/zenodo.25307042](https://doi.org/10.5281/zenodo.25307042)
+- **v1.0.1:** [10.5281/zenodo.25307043](https://doi.org/10.5281/zenodo.25307043)
+
+> Lambert, S. (2026). *OpenPDH-Bench: an open, equilibrium-referenced benchmark of propane dehydrogenation catalyst performance* (v1.0.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25307043
+
+Machine-readable citation: `CITATION.cff`.
