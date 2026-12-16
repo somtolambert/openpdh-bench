@@ -7,4 +7,8 @@ pyyaml>=6
 # Optional independent cross-check in code/02_equilibrium_reference.py:
 thermo>=0.4
 scipy>=1.10
+# Preprint (code/06_manuscript_assets.py, tools/build_*.py; the Word build also needs pandoc):
+numpy
+pandas
+openpyxl
 python-docx
