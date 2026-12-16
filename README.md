@@ -32,13 +32,15 @@ code/
   03_build_and_qa.py           validates extracted data, adds computed columns, writes release table
   04_figures.py                figures
   05_document.py               writes the README headline numbers from stats.json
+  06_manuscript_assets.py      every number, table and figure of the preprint (paper/manuscript/)
 data/raw/                      NASA coefficients + PROVENANCE.txt
 data/extraction/               sources, catalysts, measurements, quoted equilibria; search and screening logs
 data/processed/                release table, equilibrium reference, QA reports
 docs/                          CODEBOOK, EXTRACTION_PROTOCOL (with decision record), LIMITATIONS, NEXT_STEPS, GLOSSARY
-paper/                         stats.json and figures
+paper/                         stats.json, figures, and manuscript/ (preprint .docx, figures, editable figure workbook)
 tests/                         self-test on an invented fixture (never part of the data)
-tools/                         provenance logger, publish gate, DOI check (Crossref), number trace check
+tools/                         provenance logger, publish gate, DOI check (Crossref), number trace check,
+                               build_figure_workbook.py and build_manuscript.py (preprint as Word + Excel)
 ```
 
 **The file most people want:** `data/processed/openpdh_measurements.csv`, one row per reported test point, columns explained in [docs/CODEBOOK.md](docs/CODEBOOK.md).
@@ -52,6 +54,9 @@ python code/02_equilibrium_reference.py
 python code/03_build_and_qa.py
 python code/04_figures.py --final
 python code/05_document.py
+python code/06_manuscript_assets.py   # preprint numbers and figures
+python tools/build_figure_workbook.py # figure and table data as an Excel workbook with charts
+python tools/build_manuscript.py      # preprint as Word (needs pandoc)
 python tests/run_tests.py
 python tools/check_dois.py        # needs internet
 python tools/trace_check.py       # needs the papers: python code/00_literature.py fetch <PMCIDs in sources.csv>

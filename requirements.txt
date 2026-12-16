@@ -7,3 +7,4 @@ pyyaml>=6
 # Optional independent cross-check in code/02_equilibrium_reference.py:
 thermo>=0.4
 scipy>=1.10
+python-docx

@@ -9,3 +9,6 @@ venv/
 scratch/
 data/raw/literature/
 maintainer_notes/
+paper/manuscript/.assets.pkl
+paper/manuscript/.reference.docx
+paper/manuscript/*.pdf
