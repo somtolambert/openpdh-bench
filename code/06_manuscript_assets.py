@@ -168,7 +168,7 @@ def fig1():
         data[lab] = y
         ax.plot(TEMPS, y, color=c, ls=ls, lw=lw, label=lab.replace("C3H8", "C$_3$H$_8$").replace("H2", "H$_2$"))
     ax.set(xlim=(400, 750), ylim=(0, 100), xlabel="Temperature (°C)", ylabel="$X_{eq}$ (%)")
-    ax.legend(frameon=False, fontsize=6.5, loc="lower right")
+    ax.legend(frameon=False, fontsize=6.5, loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=2)
     style(ax)
     save(fig, "fig1_equilibrium_curves.png")
     return pd.DataFrame(data)
